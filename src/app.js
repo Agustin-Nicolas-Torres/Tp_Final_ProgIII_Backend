@@ -8,7 +8,8 @@ const app = express();
 
 app.use(express.json());
 
-const allowedOrigins = ["http://localhost:3001"];
+const allowedOrigins = ["http://localhost:3001",
+    "https://frontend-app-b0hl.onrender.com/",];
 
 app.use(
   cors({
